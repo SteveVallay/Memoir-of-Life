@@ -8,7 +8,8 @@
 ## 人生
 1. The Almanack of Naval Ravikant: A Guide to Wealth and Happiness
 2. The art of focus - Dan Koe
-3. The art of living 
+3. The art of living
+4. 道德经
 
 ## 投资 
 1. Intelligent investor - 英文第一版，中英文第四版
