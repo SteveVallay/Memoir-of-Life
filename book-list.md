@@ -4,6 +4,8 @@
 1. 金刚经
 2. 心经
 3. 坛经
+4. 杂阿含经
+5. 佛教十三经
 
 ## 人生
 1. The Almanack of Naval Ravikant: A Guide to Wealth and Happiness
